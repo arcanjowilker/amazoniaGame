@@ -1,0 +1,2 @@
+# amazoniaGame
+jogo  da baratinha
